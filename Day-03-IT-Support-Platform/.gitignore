@@ -1,0 +1,15 @@
+# Real credentials
+.env
+
+# Database dumps and backups (backup.sql, persistence-backup.sql)
+*.sql
+*.dump
+
+# Local database data, if ever bind-mounted
+data/
+pgdata/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
