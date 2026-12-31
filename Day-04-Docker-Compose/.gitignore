@@ -1,0 +1,12 @@
+# Real credentials
+.env
+
+# Database dumps and backups (init.sql is schema, this is data)
+persistence-backup.sql
+*-backup.sql
+*.dump
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
